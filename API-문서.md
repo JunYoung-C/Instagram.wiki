@@ -38,5 +38,8 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-||||
+|id|String|form|휴대폰 번호나 이메일 주소가 해당된다.|
+|name|String|form||
+|nickname|String|form||
+|password|String|form||
 ### Responses
