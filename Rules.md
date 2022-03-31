@@ -1,9 +1,17 @@
+# 작업 환경
+- 프론트 : VS Code
+- 백 : IntelliJ
+# 기술 스택
+- 프론트 : HTML, CSS, JavaScript
+- 백 : JAVA, Spring, JPA
 # Commit Rules
+## 브랜치 구성
+- 추가 브랜치 없이 `main`에서만 작업
 ## 양식
 ```
 type: 커밋 내용 [(#이슈 번호)] // 제목
 
-body // 본문
+body
 ```
 
 ## type
@@ -15,5 +23,5 @@ body // 본문
 - test : 테스트 추가, 테스트 리팩토링 등 production 코드 변경 x
 - chore : updating build tasks, 패키지 매니저 configs 등 production 코드 변경 x
 
-## Body
+## body
 - 커밋이 추가적인 설명이나 내용이 필요한 경우에만 작성한다.
