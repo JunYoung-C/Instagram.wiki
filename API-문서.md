@@ -46,12 +46,15 @@
 #### 200 OK
 
 ## 회원 조회
+사진, 닉네임, 이름
 ### Request Parameters
+### Responses
+#### 200 OK
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|||||
-|||||
-### Responses
+|memberId|Long|body||
+|nickname|String|body||
+|photoPath|String|body||
 
 ## 게시물 등록
 ### Request Parameters
@@ -63,11 +66,17 @@
 
 ## 게시물 목록 조회
 ### Request Parameters
+### Responses
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |||||
 |||||
-### Responses
+|||||
+|||||
+|||||
+```
+
+```
 
 ## 게시물 삭제
 ### Request Parameters
