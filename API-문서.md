@@ -7,7 +7,7 @@
 ## 회원 API
 |Method|URI|Description|
 |:--|:--|:--|
-|POST|/members|회원 등록|
+|POST|/members|[회원 등록](#회원-등록)|
 |GET|/members|회원 조회|
 
 ## 게시물 API
@@ -38,8 +38,17 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|id|String|form|휴대폰 번호나 이메일 주소가 해당된다.|
+|id|String|form|휴대폰 번호나 이메일 주소가 입력될 수 있다.|
 |name|String|form||
 |nickname|String|form||
 |password|String|form||
 ### Responses
+#### 200 OK
+## 회원 등록
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|id|String|form|휴대폰 번호나 이메일 주소가 입력될 수 있다.|
+|name|String|form||
+|nickname|String|form||
+|password|String|form||
