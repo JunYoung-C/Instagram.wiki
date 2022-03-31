@@ -28,7 +28,7 @@
 ## 답글 API
 |Method|URI|Description|
 |:--|:--|:--|
-|POST|/replies|[[답글 등록](#답글-등록)|
+|POST|/replies|[답글 등록](#답글-등록)|
 |GET|/replies|[답글 목록 조회](#답글-목록-조회)|
 |PATCH|/replies/{replyId}|[답글 수정](#답글-수정)|
 |DELETE|/replies/{replyId}|[답글 삭제](#답글-삭제)|
