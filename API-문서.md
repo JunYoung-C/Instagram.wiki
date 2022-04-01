@@ -70,14 +70,21 @@
 ### Responses
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|||||
-|||||
-|||||
-|||||
-|||||
+|postId|Long|body||
+|member.memberId|Long|body||
+|member.nickname|String|body||
+|member.imagePath|String|body||
+|filePath|String|body|현재 버전은 이미지 파일만 가능|
+|text|String|body||
+|createdDate|LocalDateTime|body||
+|ownerComment.commentId|Long|body||
+|ownerComment.text|String|body||
+|PageInfo.commentId|Long|body||
+|PageInfo.text|String|body||
+
 ```json
 {
-  "data": [
+  "posts": [
     {
       "postId": 0,
       "member": {
