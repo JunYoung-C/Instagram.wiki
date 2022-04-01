@@ -58,7 +58,7 @@
 |member.memberId|Long|body|회원 고유 번호|
 |member.nickname|String|body|회원 별명|
 |member.imagePath|String|body|프로필 사진 경로|
-|count|Long|body|회원 인원수. 최대 50명|
+|count|Long|body|회원 인원 수. 최대 50명|
 ```json
 {
   "members": [
@@ -86,7 +86,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|page|Long|body|페이지 인덱스. 0부터 시작.|
+|page|Long|query|페이지 인덱스. 0부터 시작.|
 ### Responses
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
@@ -99,9 +99,9 @@
 |createdDate|LocalDateTime|body|게시물 생성 날짜|
 |ownerComment.commentId|Long|body|게시물 주인이 단 댓글의 고유 번호|
 |ownerComment.text|String|body|게시물 주인이 단 댓글 내용|
-|PageInfo.currentPage|Long|body|현재 게시물 페이지 인덱스|
-|PageInfo.hasNext|String|body|다음 게시물의 존재 여부|
-|PageInfo.currentPageSize|String|body|현재 페이지의 게시물 개수. 최대 10개|
+|SliceInfo.currentSlice|Long|body|현재 슬라이스의 인덱스|
+|SliceInfo.hasNext|String|body|다음 게시물의 존재 여부|
+|SliceInfo.currentSliceSize|String|body|현재 슬라이스의 게시물 개수. 최대 10개|
 
 ```json
 {
@@ -126,10 +126,10 @@
       ]
     }
   ],
-  "PageInfo": {
-    "currentPage": 0,
+  "SliceInfo": {
+    "currentSlice": 0,
     "hasNext": true,
-    "currentPageSize": 10
+    "currentSliceSize": 10
   }
 }
 ```
@@ -139,7 +139,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|postId|Long|path|게시물 고유 번호에 해당되는 게시물 삭제|
+|postId|Long|path|게시물 고유 번호|
 ### Responses
 
 ## 댓글 등록
@@ -147,8 +147,9 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|||||
-|||||
+|postId|Long|form|게시물 고유 번호|
+|memberId|Long|form|회원 고유 번호|
+|text|String|form|댓글 내용|
 ### Responses
 
 ## 댓글 목록 조회
@@ -156,17 +157,48 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|||||
-|||||
+|page|Long|query|페이지 인덱스. 0부터 시작.|
 ### Responses
-
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|commentId|Long|body|댓글 고유 번호|
+|postId|Long|body|게시물 고유 번호|
+|member.memberId|Long|body|회원 고유 번호|
+|member.nickname|String|body|회원 별명|
+|member.imagePath|String|body|프로필 사진 경로|
+|text|String|body|댓글 내용|
+|createdDate|LocalDateTime|body|댓글 생성 날짜|
+|SliceInfo.currentSlice|Long|body|현재 슬라이스의 인덱스|
+|SliceInfo.hasNext|String|body|다음 댓글의 존재 여부|
+|SliceInfo.currentSliceSize|String|body|현재 슬라이스의 댓글 개수. 최대 20개|
+```json
+{
+  "comments": [
+    {
+      "commentId": 0,
+      "postId": 0,
+      "member": {
+        "memberId": 0,
+        "nickname": "junjun",
+        "imagePath": "/images/a1.png"
+      },
+      "text": "제가 단 댓글입니다.",
+      "createdDate": "2022-04-01 22:22:22"
+    }
+  ],
+  "SliceInfo": {
+    "currentSlice": 0,
+    "hasNext": true,
+    "currentSliceSize": 10
+  }
+}
+```
 ## 댓글 수정
 - `POST /comments/{commentId}`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|||||
-|||||
+|commentId|Long|path|댓글 고유 번호|
 ### Responses
 
 ## 댓글 삭제
@@ -174,8 +206,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|||||
-|||||
+|commentId|Long|path|댓글 고유 번호|
 ### Responses
 
 ## 답글 등록
@@ -183,8 +214,9 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|||||
-|||||
+|commentId|Long|form|댓글 고유 번호|
+|memberId|Long|form|회원 고유 번호|
+|text|String|form|답글 내용|
 ### Responses
 
 ## 답글 목록 조회
@@ -192,17 +224,49 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|||||
-|||||
+|page|Long|query|페이지 인덱스. 0부터 시작.|
 ### Responses
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|replyId|Long|body|답글 고유 번호|
+|commentId|Long|body|댓글 고유 번호|
+|member.memberId|Long|body|회원 고유 번호|
+|member.nickname|String|body|회원 별명|
+|member.imagePath|String|body|프로필 사진 경로|
+|text|String|body|답글 내용|
+|createdDate|LocalDateTime|body|답글 생성 날짜|
+|SliceInfo.currentSlice|Long|body|현재 슬라이스의 인덱스|
+|SliceInfo.hasNext|String|body|다음 답글의 존재 여부|
+|SliceInfo.currentSliceSize|String|body|현재 슬라이스의 답글 개수. 최대 20개|
+```json
+{
+  "replies": [
+    {
+      "replyId": 0,
+      "commentId": 0,
+      "member": {
+        "memberId": 0,
+        "nickname": "junjun",
+        "imagePath": "/images/a1.png"
+      },
+      "text": "제가 단 답글입니다.",
+      "createdDate": "2022-04-01 22:22:22"
+    }
+  ],
+  "SliceInfo": {
+    "currentSlice": 0,
+    "hasNext": true,
+    "currentSliceSize": 10
+  }
+}
+```
 
 ## 답글 수정
 - `POST /replies/{replyId}`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|||||
-|||||
+|replyId|Long|path|답글 고유 번호|
 ### Responses
 
 ## 답글 삭제
@@ -210,8 +274,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|||||
-|||||
+|replyId|Long|path|답글 고유 번호|
 ### Responses
 
 
