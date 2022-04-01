@@ -8,7 +8,7 @@
 |Method|URI|Description|
 |:--|:--|:--|
 |POST|/members|[회원 등록](#회원-등록)|
-|GET|/members|[회원 조회](#회원-조회)|
+|GET|/members|[회원 목록 조회](#회원-조회)|
 
 ## 게시물 API
 |Method|URI|Description|
@@ -45,24 +45,34 @@
 ### Responses
 #### 200 OK
 
-## 회원 조회
+## 회원 목록 조회
 사진, 닉네임, 이름
 ### Request Parameters
 ### Responses
-#### 200 OK
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|memberId|Long|body||
-|nickname|String|body||
-|photoPath|String|body||
-
+|member.memberId|Long|body|회원 고유 번호|
+|member.nickname|String|body|회원 별명|
+|member.imagePath|String|body|프로필 사진 경로|
+```json
+{
+  "members": [
+    {
+      "memberId": 0,
+      "nickname": "junjun",
+      "imagePath": "/image/a01.png"
+    }
+  ],
+  "count": 50
+}
+```
 ## 게시물 등록
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|memberId|Long|form||
-|imageFiles|List<MultipartFile>|form||
-|text|String|form||
+|memberId|Long|form|회원 고유 번호|
+|files|List<MultipartFile>|form|동영상 또는 여러 이미지. 현 버전은 이미지만 해당|
+|text|String|form|게시물 글|
 ### Responses
 
 ## 게시물 목록 조회
@@ -70,17 +80,18 @@
 ### Responses
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|postId|Long|body||
-|member.memberId|Long|body||
-|member.nickname|String|body||
-|member.imagePath|String|body||
-|filePath|String|body|현재 버전은 이미지 파일만 가능|
-|text|String|body||
-|createdDate|LocalDateTime|body||
-|ownerComment.commentId|Long|body||
-|ownerComment.text|String|body||
-|PageInfo.commentId|Long|body||
-|PageInfo.text|String|body||
+|postId|Long|body|게시물 고유 번호|
+|member.memberId|Long|body|회원 고유 번호|
+|member.nickname|String|body|회원 별명|
+|member.imagePath|String|body|프로필 사진 경로|
+|filePaths|List<String>|body|게시물 동영상 또는 여러 이미지. 현 버전은 이미지만 해당|
+|text|String|body|게시물 글|
+|createdDate|LocalDateTime|body|게시물 생성 날짜|
+|ownerComment.commentId|Long|body|게시물 주인이 단 댓글의 고유 번호|
+|ownerComment.text|String|body|게시물 주인이 단 댓글 내용|
+|PageInfo.currentPage|Long|body|현재 게시물 페이지 인덱스|
+|PageInfo.hasNext|String|body|다음 게시물의 존재 여부|
+|PageInfo.currentPageSize|String|body|현재 페이지의 게시물 개수|
 
 ```json
 {
@@ -92,7 +103,9 @@
         "nickname": "junjun",
         "imagePath": "/images/a1.png"
       },
-      "filePath": "/images/a1.png",
+      "filePaths": [
+        "/images/a1.png"
+      ],
       "text": "제가 올린 게시물입니다.",
       "createdDate": "2022-04-01 22:22:22",
       "ownerComments": [
