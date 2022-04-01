@@ -8,7 +8,7 @@
 |Method|URI|Description|
 |:--|:--|:--|
 |POST|/members|[회원 등록](#회원-등록)|
-|GET|/members|[회원 목록 조회](#회원-조회)|
+|GET|/members|[회원 목록 검색](#회원-조회)|
 
 ## 게시물 API
 |Method|URI|Description|
@@ -22,7 +22,7 @@
 |:--|:--|:--|
 |POST|/comments|[댓글 등록](#댓글-등록)|
 |GET|/comments|[댓글 목록 조회](#댓글-목록-조회)|
-|PATCH|/comments/{commentId}|[댓글 수정](#댓글-수정)|
+|POST|/comments/{commentId}|[댓글 수정](#댓글-수정)|
 |DELETE|/comments/{commentId}|[댓글 삭제](#댓글-삭제)|
 
 ## 답글 API
@@ -30,30 +30,35 @@
 |:--|:--|:--|
 |POST|/replies|[답글 등록](#답글-등록)|
 |GET|/replies|[답글 목록 조회](#답글-목록-조회)|
-|PATCH|/replies/{replyId}|[답글 수정](#답글-수정)|
+|POST|/replies/{replyId}|[답글 수정](#답글-수정)|
 |DELETE|/replies/{replyId}|[답글 삭제](#답글-삭제)|
 ---
 # Description
 ## 회원 등록
+- `POST /members`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|id|String|form|휴대폰 번호나 이메일 주소가 입력될 수 있다.|
-|name|String|form||
-|nickname|String|form||
-|password|String|form||
+|id|String|form|휴대폰 번호나 이메일 주소|
+|name|String|form|회원 이름|
+|nickname|String|form|회원 별명|
+|password|String|form|비밀번호|
 ### Responses
 #### 200 OK
 
-## 회원 목록 조회
-사진, 닉네임, 이름
+## 회원 목록 검색
+- `GET /members`
 ### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|name|Long|query|이름에 name을 포함하는 회원 검색|
 ### Responses
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |member.memberId|Long|body|회원 고유 번호|
 |member.nickname|String|body|회원 별명|
 |member.imagePath|String|body|프로필 사진 경로|
+|count|Long|body|회원 인원수. 최대 50명|
 ```json
 {
   "members": [
@@ -67,6 +72,7 @@
 }
 ```
 ## 게시물 등록
+- `POST /posts`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
@@ -76,7 +82,11 @@
 ### Responses
 
 ## 게시물 목록 조회
+- `GET /posts`
 ### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|page|Long|body|페이지 인덱스. 0부터 시작.|
 ### Responses
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
@@ -91,7 +101,7 @@
 |ownerComment.text|String|body|게시물 주인이 단 댓글 내용|
 |PageInfo.currentPage|Long|body|현재 게시물 페이지 인덱스|
 |PageInfo.hasNext|String|body|다음 게시물의 존재 여부|
-|PageInfo.currentPageSize|String|body|현재 페이지의 게시물 개수|
+|PageInfo.currentPageSize|String|body|현재 페이지의 게시물 개수. 최대 10개|
 
 ```json
 {
@@ -125,14 +135,15 @@
 ```
 
 ## 게시물 삭제
+- `DELETE /posts/{postId}`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|||||
-|||||
+|postId|Long|path|게시물 고유 번호에 해당되는 게시물 삭제|
 ### Responses
 
 ## 댓글 등록
+- `POST /comments`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
@@ -141,6 +152,7 @@
 ### Responses
 
 ## 댓글 목록 조회
+- `GET /comments`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
@@ -149,14 +161,7 @@
 ### Responses
 
 ## 댓글 수정
-### Request Parameters
-|Name|Type|Param Type|Description|
-|:--|:--|:--|:--|
-|||||
-|||||
-### Responses
-
-## 댓글 수정
+- `POST /comments/{commentId}`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
@@ -165,6 +170,7 @@
 ### Responses
 
 ## 댓글 삭제
+- `DELETE/comments/{commentId}`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
@@ -173,6 +179,7 @@
 ### Responses
 
 ## 답글 등록
+- `POST /replies`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
@@ -181,6 +188,7 @@
 ### Responses
 
 ## 답글 목록 조회
+- `GET /replies`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
@@ -189,6 +197,7 @@
 ### Responses
 
 ## 답글 수정
+- `POST /replies/{replyId}`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
@@ -197,6 +206,7 @@
 ### Responses
 
 ## 답글 삭제
+- `DELETE /replies/{replyId}`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
