@@ -60,8 +60,9 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|||||
-|||||
+|memberId|Long|form||
+|imageFiles|List<MultipartFile>|form||
+|text|String|form||
 ### Responses
 
 ## 게시물 목록 조회
@@ -74,8 +75,33 @@
 |||||
 |||||
 |||||
-```
-
+```json
+{
+  "data": [
+    {
+      "postId": 0,
+      "member": {
+        "memberId": 0,
+        "nickname": "junjun",
+        "imagePath": "/images/a1.png"
+      },
+      "filePath": "/images/a1.png",
+      "text": "제가 올린 게시물입니다.",
+      "createdDate": "2022-04-01 22:22:22",
+      "ownerComments": [
+        {
+          "commentId": 0,
+          "text": "안녕하세요~"
+        }
+      ]
+    }
+  ],
+  "PageInfo": {
+    "currentPage": 0,
+    "hasNext": true,
+    "currentPageSize": 10
+  }
+}
 ```
 
 ## 게시물 삭제
