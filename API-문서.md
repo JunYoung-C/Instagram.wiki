@@ -9,7 +9,7 @@
 |Method|URI|Description|
 |:--|:--|:--|
 |POST|/members|[회원 등록](#회원-등록)|
-|GET|/members|[회원 목록 검색](#회원-조회)|
+|GET|/members|[회원 목록 검색](#회원-목록-검색)|
 
 ## 게시물 API
 |Method|URI|Description|
