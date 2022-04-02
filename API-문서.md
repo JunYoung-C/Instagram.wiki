@@ -16,6 +16,7 @@
 |:--|:--|:--|
 |POST|/posts|[게시물 등록](#게시물-등록)|
 |GET|/posts|[게시물 목록 조회](#게시물-목록-조회)|
+|POST|/posts/{postId}|[게시물 수정](#게시물-수정)|
 |DELETE|/posts/{postId}|[게시물 삭제](#게시물-삭제)|
 
 ## 댓글 API
@@ -130,6 +131,15 @@
   }
 }
 ```
+
+## 게시물 수정
+- `POST /posts/{postId}`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|postId|Long|path|게시물 고유 번호|
+|modifiedText|String|form|수정한 게시물 글. 글만 변경 가능.|
+### Responses
 
 ## 게시물 삭제
 - `DELETE /posts/{postId}`
