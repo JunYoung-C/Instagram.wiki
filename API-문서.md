@@ -195,6 +195,7 @@
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |commentId|Long|path|댓글 고유 번호|
+|modifiedText|String|form|수정한 댓글 내용|
 ### Responses
 
 ## 댓글 삭제
@@ -263,6 +264,7 @@
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |replyId|Long|path|답글 고유 번호|
+|modifiedText|String|form|수정한 답글 내용|
 ### Responses
 
 ## 답글 삭제
