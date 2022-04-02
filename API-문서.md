@@ -53,7 +53,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|name|Long|query|이름에 name을 포함하는 회원 검색|
+|nicknameFragment|Long|query|별명에 nicknameFragment을 포함하는 회원 검색|
 ### Responses
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
