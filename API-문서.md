@@ -226,7 +226,6 @@
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |replyId|Long|body|답글 고유 번호|
-|commentId|Long|body|댓글 고유 번호|
 |member.memberId|Long|body|회원 고유 번호|
 |member.nickname|String|body|회원 별명|
 |member.imagePath|String|body|프로필 사진 경로|
@@ -240,7 +239,6 @@
   "replies": [
     {
       "replyId": 0,
-      "commentId": 0,
       "member": {
         "memberId": 0,
         "nickname": "junjun",
