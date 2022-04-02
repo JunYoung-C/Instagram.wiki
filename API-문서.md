@@ -158,12 +158,12 @@
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |commentId|Long|body|댓글 고유 번호|
-|postId|Long|body|게시물 고유 번호|
 |member.memberId|Long|body|회원 고유 번호|
 |member.nickname|String|body|회원 별명|
 |member.imagePath|String|body|프로필 사진 경로|
 |text|String|body|댓글 내용|
 |createdDate|LocalDateTime|body|댓글 생성 날짜|
+|replyCount|Long|body|댓글에 달린 답글 개수|
 |SliceInfo.currentSlice|Long|body|현재 슬라이스의 인덱스|
 |SliceInfo.hasNext|String|body|다음 댓글의 존재 여부|
 |SliceInfo.currentSliceSize|String|body|현재 슬라이스의 댓글 개수. 최대 20개|
@@ -172,7 +172,6 @@
   "comments": [
     {
       "commentId": 0,
-      "postId": 0,
       "member": {
         "memberId": 0,
         "nickname": "junjun",
@@ -180,6 +179,7 @@
       },
       "text": "제가 단 댓글입니다.",
       "createdDate": "2022-04-01 22:22:22"
+      "replyCount": 0
     }
   ],
   "SliceInfo": {
