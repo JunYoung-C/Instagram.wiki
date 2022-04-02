@@ -98,9 +98,9 @@
 |post.text|String|body|게시물 글|
 |post.createdDate|LocalDateTime|body|게시물 생성 날짜|
 |post.ownerComments|`List<String>`|body|게시물 주인의 댓글 내용|
-|SliceInfo.currentSlice|Long|body|현재 슬라이스의 인덱스|
-|SliceInfo.hasNext|String|body|다음 게시물의 존재 여부|
-|SliceInfo.currentSliceSize|String|body|현재 슬라이스의 게시물 개수. 최대 10개|
+|sliceInfo.currentSlice|Long|body|현재 슬라이스의 인덱스|
+|sliceInfo.hasNext|String|body|다음 게시물의 존재 여부|
+|sliceInfo.currentSliceSize|String|body|현재 슬라이스의 게시물 개수. 최대 10개|
 
 ```json
 {
@@ -122,7 +122,7 @@
       ]
     }
   ],
-  "SliceInfo": {
+  "sliceInfo": {
     "currentSlice": 0,
     "hasNext": true,
     "currentSliceSize": 10
@@ -164,9 +164,9 @@
 |comment.text|String|body|댓글 내용|
 |comment.createdDate|LocalDateTime|body|댓글 생성 날짜|
 |comment.replyCount|Long|body|댓글에 달린 답글 개수|
-|SliceInfo.currentSlice|Long|body|현재 슬라이스의 인덱스|
-|SliceInfo.hasNext|String|body|다음 댓글의 존재 여부|
-|SliceInfo.currentSliceSize|String|body|현재 슬라이스의 댓글 개수. 최대 20개|
+|sliceInfo.currentSlice|Long|body|현재 슬라이스의 인덱스|
+|sliceInfo.hasNext|String|body|다음 댓글의 존재 여부|
+|sliceInfo.currentSliceSize|String|body|현재 슬라이스의 댓글 개수. 최대 20개|
 ```json
 {
   "comments": [
@@ -182,7 +182,7 @@
       "replyCount": 0
     }
   ],
-  "SliceInfo": {
+  "sliceInfo": {
     "currentSlice": 0,
     "hasNext": true,
     "currentSliceSize": 10
@@ -231,9 +231,9 @@
 |reply.member.imagePath|String|body|프로필 사진 경로|
 |reply.text|String|body|답글 내용|
 |reply.createdDate|LocalDateTime|body|답글 생성 날짜|
-|SliceInfo.currentSlice|Long|body|현재 슬라이스의 인덱스|
-|SliceInfo.hasNext|String|body|다음 답글의 존재 여부|
-|SliceInfo.currentSliceSize|String|body|현재 슬라이스의 답글 개수. 최대 20개|
+|sliceInfo.currentSlice|Long|body|현재 슬라이스의 인덱스|
+|sliceInfo.hasNext|String|body|다음 답글의 존재 여부|
+|sliceInfo.currentSliceSize|String|body|현재 슬라이스의 답글 개수. 최대 20개|
 ```json
 {
   "replies": [
@@ -248,7 +248,7 @@
       "createdDate": "2022-04-01 22:22:22"
     }
   ],
-  "SliceInfo": {
+  "sliceInfo": {
     "currentSlice": 0,
     "hasNext": true,
     "currentSliceSize": 10
