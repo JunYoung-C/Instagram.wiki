@@ -77,7 +77,7 @@
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |memberId|Long|form|회원 고유 번호|
-|files|List<MultipartFile>|form|동영상 또는 여러 이미지. 현 버전은 이미지만 해당|
+|files|`List<MultipartFile>`|form|동영상 또는 여러 이미지. 현 버전은 이미지만 해당|
 |text|String|form|게시물 글|
 ### Responses
 
@@ -94,7 +94,7 @@
 |member.memberId|Long|body|회원 고유 번호|
 |member.nickname|String|body|회원 별명|
 |member.imagePath|String|body|프로필 사진 경로|
-|filePaths|List<String>|body|게시물 동영상 또는 여러 이미지. 현 버전은 이미지만 해당|
+|filePaths|`List<String>`|body|게시물 동영상 또는 여러 이미지. 현 버전은 이미지만 해당|
 |text|String|body|게시물 글|
 |createdDate|LocalDateTime|body|게시물 생성 날짜|
 |ownerComment.commentId|Long|body|게시물 주인이 단 댓글의 고유 번호|
