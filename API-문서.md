@@ -90,14 +90,14 @@
 ### Responses
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|postId|Long|body|게시물 고유 번호|
-|member.memberId|Long|body|회원 고유 번호|
-|member.nickname|String|body|회원 별명|
-|member.imagePath|String|body|프로필 사진 경로|
-|filePaths|`List<String>`|body|게시물 동영상 경로 또는 여러 이미지 경로. 현 버전은 이미지만 해당|
-|text|String|body|게시물 글|
-|createdDate|LocalDateTime|body|게시물 생성 날짜|
-|ownerComments|`List<String>`|body|게시물 주인의 댓글 내용|
+|post.postId|Long|body|게시물 고유 번호|
+|post.member.memberId|Long|body|회원 고유 번호|
+|post.member.nickname|String|body|회원 별명|
+|post.member.imagePath|String|body|프로필 사진 경로|
+|post.filePaths|`List<String>`|body|게시물 동영상 경로 또는 여러 이미지 경로. 현 버전은 이미지만 해당|
+|post.text|String|body|게시물 글|
+|post.createdDate|LocalDateTime|body|게시물 생성 날짜|
+|post.ownerComments|`List<String>`|body|게시물 주인의 댓글 내용|
 |SliceInfo.currentSlice|Long|body|현재 슬라이스의 인덱스|
 |SliceInfo.hasNext|String|body|다음 게시물의 존재 여부|
 |SliceInfo.currentSliceSize|String|body|현재 슬라이스의 게시물 개수. 최대 10개|
@@ -157,13 +157,13 @@
 ### Responses
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|commentId|Long|body|댓글 고유 번호|
-|member.memberId|Long|body|회원 고유 번호|
-|member.nickname|String|body|회원 별명|
-|member.imagePath|String|body|프로필 사진 경로|
-|text|String|body|댓글 내용|
-|createdDate|LocalDateTime|body|댓글 생성 날짜|
-|replyCount|Long|body|댓글에 달린 답글 개수|
+|comment.commentId|Long|body|댓글 고유 번호|
+|comment.member.memberId|Long|body|회원 고유 번호|
+|comment.member.nickname|String|body|회원 별명|
+|comment.member.imagePath|String|body|프로필 사진 경로|
+|comment.text|String|body|댓글 내용|
+|comment.createdDate|LocalDateTime|body|댓글 생성 날짜|
+|comment.replyCount|Long|body|댓글에 달린 답글 개수|
 |SliceInfo.currentSlice|Long|body|현재 슬라이스의 인덱스|
 |SliceInfo.hasNext|String|body|다음 댓글의 존재 여부|
 |SliceInfo.currentSliceSize|String|body|현재 슬라이스의 댓글 개수. 최대 20개|
@@ -225,12 +225,12 @@
 ### Responses
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|replyId|Long|body|답글 고유 번호|
-|member.memberId|Long|body|회원 고유 번호|
-|member.nickname|String|body|회원 별명|
-|member.imagePath|String|body|프로필 사진 경로|
-|text|String|body|답글 내용|
-|createdDate|LocalDateTime|body|답글 생성 날짜|
+|reply.replyId|Long|body|답글 고유 번호|
+|reply.member.memberId|Long|body|회원 고유 번호|
+|reply.member.nickname|String|body|회원 별명|
+|reply.member.imagePath|String|body|프로필 사진 경로|
+|reply.text|String|body|답글 내용|
+|reply.createdDate|LocalDateTime|body|답글 생성 날짜|
 |SliceInfo.currentSlice|Long|body|현재 슬라이스의 인덱스|
 |SliceInfo.hasNext|String|body|다음 답글의 존재 여부|
 |SliceInfo.currentSliceSize|String|body|현재 슬라이스의 답글 개수. 최대 20개|
