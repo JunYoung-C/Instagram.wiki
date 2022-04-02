@@ -97,8 +97,7 @@
 |filePaths|`List<String>`|body|게시물 동영상 경로 또는 여러 이미지 경로. 현 버전은 이미지만 해당|
 |text|String|body|게시물 글|
 |createdDate|LocalDateTime|body|게시물 생성 날짜|
-|ownerComment.commentId|Long|body|게시물 주인이 단 댓글의 고유 번호|
-|ownerComment.text|String|body|게시물 주인이 단 댓글 내용|
+|ownerComments|`List<String>`|body|게시물 주인의 댓글 내용|
 |SliceInfo.currentSlice|Long|body|현재 슬라이스의 인덱스|
 |SliceInfo.hasNext|String|body|다음 게시물의 존재 여부|
 |SliceInfo.currentSliceSize|String|body|현재 슬라이스의 게시물 개수. 최대 10개|
@@ -119,10 +118,7 @@
       "text": "제가 올린 게시물입니다.",
       "createdDate": "2022-04-01 22:22:22",
       "ownerComments": [
-        {
-          "commentId": 0,
-          "text": "안녕하세요~"
-        }
+        "안녕하세요~"
       ]
     }
   ],
