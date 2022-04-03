@@ -164,6 +164,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
+|postId|Long|query|게시물 고유 번호|
 |page|int|query|페이지 인덱스. 0부터 시작.|
 ### Responses
 |Name|Type|Param Type|Description|
@@ -232,6 +233,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
+|commentId|Long|query|댓글 고유 번호|
 |page|int|query|페이지 인덱스. 0부터 시작.|
 ### Responses
 |Name|Type|Param Type|Description|
