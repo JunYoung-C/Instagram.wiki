@@ -88,7 +88,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|page|Long|query|페이지 인덱스. 0부터 시작.|
+|page|int|query|페이지 인덱스. 0부터 시작.|
 ### Responses
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
@@ -164,7 +164,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|page|Long|query|페이지 인덱스. 0부터 시작.|
+|page|int|query|페이지 인덱스. 0부터 시작.|
 ### Responses
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
@@ -232,7 +232,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|page|Long|query|페이지 인덱스. 0부터 시작.|
+|page|int|query|페이지 인덱스. 0부터 시작.|
 ### Responses
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
