@@ -41,7 +41,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|id|String|form|휴대폰 번호나 이메일 주소|
+|phoneNumberOrEmail|String|form|휴대폰 번호나 이메일 주소|
 |name|String|form|회원 이름|
 |nickname|String|form|회원 별명|
 |password|String|form|비밀번호|
