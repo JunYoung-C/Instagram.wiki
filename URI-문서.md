@@ -24,7 +24,7 @@
 |:--|:--|:--|:--|
 |POST|/posts|[게시물 등록](#게시물-등록)|form|
 |GET|/posts|[게시물 목록 조회](#게시물-목록-조회)|api|
-|POST|/posts/{postId}/edit|[게시물 수정](#게시물-수정)|form|
+|POST|/posts/{postId}|[게시물 수정](#게시물-수정)|form|
 |DELETE|/posts/{postId}|[게시물 삭제](#게시물-삭제)|api|
 
 ## 댓글
@@ -32,7 +32,7 @@
 |:--|:--|:--|:--|
 |POST|/comments|[댓글 등록](#댓글-등록)|form|
 |GET|/comments|[댓글 목록 조회](#댓글-목록-조회)|api|
-|POST|/comments/{commentId}/edit|[댓글 수정](#댓글-수정)|form|
+|POST|/comments/{commentId}|[댓글 수정](#댓글-수정)|form|
 |DELETE|/comments/{commentId}|[댓글 삭제](#댓글-삭제)|api|
 
 ## 답글
@@ -40,22 +40,10 @@
 |:--|:--|:--|:--|
 |POST|/replies|[답글 등록](#답글-등록)|form|
 |GET|/replies|[답글 목록 조회](#답글-목록-조회)|api|
-|POST|/replies/{replyId}/edit|[답글 수정](#답글-수정)|form|
+|POST|/replies/{replyId}|[답글 수정](#답글-수정)|form|
 |DELETE|/replies/{replyId}|[답글 삭제](#답글-삭제)|api|
 ---
 # Description
-## 회원 등록
-- `POST /members`
-### Request Parameters
-|Name|Type|Param Type|Description|
-|:--|:--|:--|:--|
-|phoneNumberOrEmail|String|form|휴대폰 번호나 이메일 주소|
-|name|String|form|회원 이름|
-|nickname|String|form|회원 별명|
-|password|String|form|비밀번호|
-### Responses
-#### 200 OK
-
 ## 회원 목록 검색
 - `GET /members`
 ### Request Parameters
@@ -81,6 +69,19 @@
   "count": 50
 }
 ```
+
+## 회원 등록
+- `POST /members/new`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|phoneNumberOrEmail|String|form|휴대폰 번호나 이메일 주소|
+|name|String|form|회원 이름|
+|nickname|String|form|회원 별명|
+|password|String|form|비밀번호|
+### Responses
+#### 200 OK
+
 ## 게시물 등록
 - `POST /posts`
 ### Request Parameters
