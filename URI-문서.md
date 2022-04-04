@@ -109,6 +109,7 @@
 |post.text|String|body|게시물 글|
 |post.createdDate|LocalDateTime|body|게시물 생성 날짜|
 |post.ownerComments|`List<String>`|body|게시물 주인의 댓글 내용|
+|post.commentCount|Long|body|게시물에 달린 댓글 개수|
 |sliceInfo.currentSlice|Long|body|현재 슬라이스의 인덱스|
 |sliceInfo.hasNext|String|body|다음 게시물의 존재 여부|
 |sliceInfo.currentSliceSize|String|body|현재 슬라이스의 게시물 개수. 최대 10개|
@@ -128,6 +129,7 @@
       ],
       "text": "제가 올린 게시물입니다.",
       "createdDate": "2022-04-01 22:22:22",
+      "commentCount": 0,
       "ownerComments": [
         "안녕하세요~"
       ]
