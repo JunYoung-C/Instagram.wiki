@@ -8,39 +8,39 @@
 ## 홈
 |Method|URI|Description|type|
 |:--|:--|:--|:--|
-|GET|/|메인 페이지 조회||
-|GET|/members|[회원 목록 검색](#회원-목록-검색)||
-|POST|/members/new|[회원 목록 검색](#회원-목록-검색)||
+|GET|/|메인 페이지 조회|-|
+|GET|/sign-in|로그인 페이지 조회|-|
 
-## 회원 API
+## 회원
+|Method|URI|Description|type|
+|:--|:--|:--|:--|
+|GET|/members|[회원 목록 검색](#회원-목록-검색)|api|
+|POST|/members/new|[회원 등록](#회원-등록)|form|
+|GET|/members/new|회원 등록 페이지 조회|-|
+
+## 게시물
+|Method|URI|Description|type|
+|:--|:--|:--|:--|
+|POST|/posts|[게시물 등록](#게시물-등록)|form|
+|GET|/posts|[게시물 목록 조회](#게시물-목록-조회)|api|
+|POST|/posts/{postId}/edit|[게시물 수정](#게시물-수정)|form|
+|DELETE|/posts/{postId}|[게시물 삭제](#게시물-삭제)|api|
+
+## 댓글
+|Method|URI|Description|type|
+|:--|:--|:--|:--|
+|POST|/comments|[댓글 등록](#댓글-등록)|form|
+|GET|/comments|[댓글 목록 조회](#댓글-목록-조회)|api|
+|POST|/comments/{commentId}|[댓글 수정](#댓글-수정)|form|
+|DELETE|/comments/{commentId}|[댓글 삭제](#댓글-삭제)|api|
+
+## 답글
 |Method|URI|Description|
 |:--|:--|:--|
-|POST|/members|[회원 등록](#회원-등록)|
-|GET|/members|[회원 목록 검색](#회원-목록-검색)|
-
-## 게시물 API
-|Method|URI|Description|
-|:--|:--|:--|
-|POST|/posts|[게시물 등록](#게시물-등록)|
-|GET|/posts|[게시물 목록 조회](#게시물-목록-조회)|
-|POST|/posts/{postId}|[게시물 수정](#게시물-수정)|
-|DELETE|/posts/{postId}|[게시물 삭제](#게시물-삭제)|
-
-## 댓글 API
-|Method|URI|Description|
-|:--|:--|:--|
-|POST|/comments|[댓글 등록](#댓글-등록)|
-|GET|/comments|[댓글 목록 조회](#댓글-목록-조회)|
-|POST|/comments/{commentId}|[댓글 수정](#댓글-수정)|
-|DELETE|/comments/{commentId}|[댓글 삭제](#댓글-삭제)|
-
-## 답글 API
-|Method|URI|Description|
-|:--|:--|:--|
-|POST|/replies|[답글 등록](#답글-등록)|
-|GET|/replies|[답글 목록 조회](#답글-목록-조회)|
-|POST|/replies/{replyId}|[답글 수정](#답글-수정)|
-|DELETE|/replies/{replyId}|[답글 삭제](#답글-삭제)|
+|POST|/replies|[답글 등록](#답글-등록)||form|
+|GET|/replies|[답글 목록 조회](#답글-목록-조회)|api|
+|POST|/replies/{replyId}|[답글 수정](#답글-수정)|form|
+|DELETE|/replies/{replyId}|[답글 삭제](#답글-삭제)|api|
 ---
 # Description
 ## 회원 등록
