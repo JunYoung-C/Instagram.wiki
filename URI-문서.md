@@ -1,3 +1,4 @@
+- HTTP form과 HTTP api를 혼용하여 사용하였다. HTTP form에 해당되는 경우 컨트롤 URI를 사용하였다.
 - 참고 자료
   - [REST API 제대로 알고 사용하기](https://meetup.toast.com/posts/92)
   - [What is REST](https://restfulapi.net/)
@@ -31,7 +32,7 @@
 |:--|:--|:--|:--|
 |POST|/comments|[댓글 등록](#댓글-등록)|form|
 |GET|/comments|[댓글 목록 조회](#댓글-목록-조회)|api|
-|POST|/comments/{commentId}|[댓글 수정](#댓글-수정)|form|
+|POST|/comments/{commentId}/edit|[댓글 수정](#댓글-수정)|form|
 |DELETE|/comments/{commentId}|[댓글 삭제](#댓글-삭제)|api|
 
 ## 답글
@@ -39,7 +40,7 @@
 |:--|:--|:--|:--|
 |POST|/replies|[답글 등록](#답글-등록)|form|
 |GET|/replies|[답글 목록 조회](#답글-목록-조회)|api|
-|POST|/replies/{replyId}|[답글 수정](#답글-수정)|form|
+|POST|/replies/{replyId}/edit|[답글 수정](#답글-수정)|form|
 |DELETE|/replies/{replyId}|[답글 삭제](#답글-삭제)|api|
 ---
 # Description
