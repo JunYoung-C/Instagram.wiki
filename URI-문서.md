@@ -17,7 +17,7 @@
 |:--|:--|:--|:--|
 |GET|/members|[회원 목록 검색](#회원-목록-검색)|api|
 |POST|/members/new|[회원 등록](#회원-등록)|form|
-|GET|/members/new|회원 등록 페이지 조회|-|
+|GET|/members/new|회원가입 페이지 조회|-|
 
 ## 게시물
 |Method|URI|Description|type|
