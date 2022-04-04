@@ -5,6 +5,13 @@
   - [Boost-course Full-Stack Web Developer public Api](http://49.236.147.192:9090/swagger-ui.html#/%EC%98%88%EC%95%BD_API)
 
 # 목차
+## 홈
+|Method|URI|Description|type|
+|:--|:--|:--|:--|
+|GET|/|메인 페이지 조회||
+|GET|/members|[회원 목록 검색](#회원-목록-검색)||
+|POST|/members/new|[회원 목록 검색](#회원-목록-검색)||
+
 ## 회원 API
 |Method|URI|Description|
 |:--|:--|:--|
