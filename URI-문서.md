@@ -35,9 +35,9 @@
 |DELETE|/comments/{commentId}|[댓글 삭제](#댓글-삭제)|api|
 
 ## 답글
-|Method|URI|Description|
-|:--|:--|:--|
-|POST|/replies|[답글 등록](#답글-등록)||form|
+|Method|URI|Description|type|
+|:--|:--|:--|:--|
+|POST|/replies|[답글 등록](#답글-등록)|form|
 |GET|/replies|[답글 목록 조회](#답글-목록-조회)|api|
 |POST|/replies/{replyId}|[답글 수정](#답글-수정)|form|
 |DELETE|/replies/{replyId}|[답글 삭제](#답글-삭제)|api|
