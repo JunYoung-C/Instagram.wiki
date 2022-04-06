@@ -5,7 +5,12 @@
 |Method|URI|Description|type|
 |:--|:--|:--|:--|
 |GET|/|메인 페이지 조회|-|
+
+## 로그인
+|Method|URI|Description|type|
+|:--|:--|:--|:--|
 |GET|/sign-in|로그인 페이지 조회|-|
+|POST|/sign-in|로그인|form|
 
 ## 회원
 |Method|URI|Description|type|
@@ -39,6 +44,27 @@
 |DELETE|/replies/{replyId}|[답글 삭제](#답글-삭제)|api|
 ---
 # Description
+
+## 로그인
+- `POST /sign-in`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|id|String|form|전화번호, 사용자 이름 또는 이메일 중 하나|
+|password|String|form|비밀번호|
+### Responses
+#### 200 OK
+
+## 게시물 등록
+- `POST /posts`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|memberId|Long|form|회원 고유 번호|
+|files|`List<MultipartFile>`|form|동영상 또는 여러 이미지. 현 버전은 이미지만 해당|
+|text|String|form|게시물 글|
+### Responses
+
 ## 회원 목록 검색
 - `GET /members`
 ### Request Parameters
@@ -75,7 +101,6 @@
 |nickname|String|form|회원 별명|
 |password|String|form|비밀번호|
 ### Responses
-#### 200 OK
 
 ## 게시물 등록
 - `POST /posts`
