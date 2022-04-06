@@ -6,18 +6,14 @@
 |:--|:--|:--|:--|
 |GET|/|메인 페이지 조회|-|
 
-## 로그인
-|Method|URI|Description|type|
-|:--|:--|:--|:--|
-|GET|/sign-in|로그인 페이지 조회|-|
-|POST|/sign-in|[로그인](#로그인-1)|form|
-
 ## 회원
 |Method|URI|Description|type|
 |:--|:--|:--|:--|
 |GET|/members|[회원 목록 검색](#회원-목록-검색)|api|
-|POST|/members/new|[회원 등록](#회원-등록)|form|
-|GET|/members/new|회원가입 페이지 조회|-|
+|POST|/members/sign-up|[회원 등록](#회원-등록)|form|
+|GET|/members/sign-up|회원가입 페이지 조회|-|
+|GET|/members/sign-in|로그인 페이지 조회|-|
+|POST|/members/sign-in|[로그인](#로그인)|form|
 
 ## 게시물
 |Method|URI|Description|type|
