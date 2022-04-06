@@ -94,7 +94,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|id|String|form|전화번호, 사용자 이름 또는 이메일 중 하나|
+|signInId|String|form|전화번호, 사용자 이름 또는 이메일 중 하나|
 |password|String|form|비밀번호|
 ### Responses
 
