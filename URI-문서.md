@@ -1,7 +1,7 @@
 - HTTP form과 HTTP api를 혼용하여 사용하였다.
 
 # 목차
-## 홈
+## 메인
 |Method|URI|Description|type|
 |:--|:--|:--|:--|
 |GET|/|메인 페이지 조회|-|
