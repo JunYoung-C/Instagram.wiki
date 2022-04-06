@@ -90,7 +90,7 @@
 #### 200 OK
 
 ## 로그인
-- `POST /sign-in`
+- `POST /signin`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
