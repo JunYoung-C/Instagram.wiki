@@ -10,10 +10,10 @@
 |Method|URI|Description|type|
 |:--|:--|:--|:--|
 |GET|/members|[회원 목록 검색](#회원-목록-검색)|api|
-|POST|/members/sign-up|[회원 등록](#회원-등록)|form|
-|GET|/members/sign-up|회원가입 페이지 조회|-|
-|GET|/members/sign-in|로그인 페이지 조회|-|
-|POST|/members/sign-in|[로그인](#로그인)|form|
+|GET|/members/signup|회원가입 페이지 조회|-|
+|POST|/members/signup|[회원 등록](#회원-등록)|form|
+|GET|/members/signin|로그인 페이지 조회|-|
+|POST|/members/signin|[로그인](#로그인)|form|
 
 ## 게시물
 |Method|URI|Description|type|
@@ -40,16 +40,6 @@
 |DELETE|/replies/{replyId}|[답글 삭제](#답글-삭제)|api|
 ---
 # Description
-
-## 로그인
-- `POST /sign-in`
-### Request Parameters
-|Name|Type|Param Type|Description|
-|:--|:--|:--|:--|
-|id|String|form|전화번호, 사용자 이름 또는 이메일 중 하나|
-|password|String|form|비밀번호|
-### Responses
-#### 200 OK
 
 ## 게시물 등록
 - `POST /posts`
@@ -88,13 +78,23 @@
 ```
 
 ## 회원 등록
-- `POST /members/new`
+- `POST /members/signup`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |phoneNumberOrEmail|String|form|휴대폰 번호나 이메일 주소|
 |name|String|form|회원 이름|
 |nickname|String|form|회원 별명|
+|password|String|form|비밀번호|
+### Responses
+#### 200 OK
+
+## 로그인
+- `POST /sign-in`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|id|String|form|전화번호, 사용자 이름 또는 이메일 중 하나|
 |password|String|form|비밀번호|
 ### Responses
 
