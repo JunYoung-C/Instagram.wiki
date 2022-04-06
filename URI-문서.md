@@ -82,8 +82,8 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|phoneNumberOrEmail|String|form|휴대폰 번호나 이메일 주소|
-|name|String|form|회원 이름|
+|phoneNumberOrEmail|String|form|휴대폰 번호는 번호만 입력 가능. 이메일은 @ 필수.|
+|name|String|form|회원 이름. 문자, 숫자, 밑줄 및 마침표만 사용 가능|
 |nickname|String|form|회원 별명|
 |password|String|form|비밀번호|
 ### Responses
