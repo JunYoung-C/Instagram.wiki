@@ -128,6 +128,7 @@
 |post.commentCount|Long|body|게시물에 달린 댓글 개수|
 |sliceInfo.hasNext|boolean|body|다음 게시물의 존재 여부|
 |sliceInfo.maxSize|int|body|최대 게시물 개수: 10개|
+|sliceInfo.page|int|body|현재 페이지|
 
 ```json
 {
@@ -152,7 +153,8 @@
   ],
   "sliceInfo": {
     "hasNext": true,
-    "maxSize": 10
+    "maxSize": 10,
+    "page": 0
   }
 }
 ```
@@ -203,6 +205,7 @@
 |comment.replyCount|Long|body|댓글에 달린 답글 개수|
 |sliceInfo.hasNext|boolean|body|다음 댓글의 존재 여부|
 |sliceInfo.maxSize|int|body|최대 댓글 개수: 20개|
+|sliceInfo.page|int|body|현재 페이지|
 ```json
 {
   "comments": [
@@ -220,7 +223,8 @@
   ],
   "sliceInfo": {
     "hasNext": true,
-    "maxSize": 10
+    "maxSize": 10,
+    "page": 0
   }
 }
 ```
@@ -269,6 +273,7 @@
 |reply.createdDate|LocalDateTime|body|답글 생성 날짜|
 |sliceInfo.hasNext|boolean|body|다음 답글의 존재 여부|
 |sliceInfo.maxSize|int|body|최대 답글 개수: 20개|
+|sliceInfo.page|int|body|현재 페이지|
 ```json
 {
   "replies": [
@@ -285,7 +290,8 @@
   ],
   "sliceInfo": {
     "hasNext": true,
-    "maxSize": 10
+    "maxSize": 10,
+    "page": 0
   }
 }
 ```
