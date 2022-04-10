@@ -124,7 +124,6 @@
 |post.filePaths|`List<String>`|body|게시물 동영상 경로 또는 여러 이미지 경로. 현 버전은 이미지만 해당|
 |post.text|String|body|게시물 글|
 |post.createdDate|LocalDateTime|body|게시물 생성 날짜|
-|post.ownerComments|`List<String>`|body|게시물 주인의 댓글 내용|
 |post.commentCount|Long|body|게시물에 달린 댓글 개수|
 |sliceInfo.hasNext|boolean|body|다음 게시물의 존재 여부|
 |sliceInfo.maxSize|int|body|최대 게시물 개수: 10개|
@@ -146,9 +145,6 @@
       "text": "제가 올린 게시물입니다.",
       "createdDate": "2022-04-01 22:22:22",
       "commentCount": 0,
-      "ownerComments": [
-        "안녕하세요~"
-      ]
     }
   ],
   "sliceInfo": {
