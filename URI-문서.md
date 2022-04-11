@@ -28,7 +28,6 @@
 |:--|:--|:--|:--|
 |POST|/comments|[댓글 등록](#댓글-등록)|form|
 |GET|/comments|[댓글 목록 조회](#댓글-목록-조회)|api|
-|POST|/comments/{commentId}|[댓글 수정](#댓글-수정)|form|
 |DELETE|/comments/{commentId}|[댓글 삭제](#댓글-삭제)|api|
 
 ## 답글
@@ -36,7 +35,6 @@
 |:--|:--|:--|:--|
 |POST|/replies|[답글 등록](#답글-등록)|form|
 |GET|/replies|[답글 목록 조회](#답글-목록-조회)|api|
-|POST|/replies/{replyId}|[답글 수정](#답글-수정)|form|
 |DELETE|/replies/{replyId}|[답글 삭제](#답글-삭제)|api|
 ---
 # Description
@@ -224,14 +222,6 @@
   }
 }
 ```
-## 댓글 수정
-- `POST /comments/{commentId}`
-### Request Parameters
-|Name|Type|Param Type|Description|
-|:--|:--|:--|:--|
-|commentId|Long|path|댓글 고유 번호|
-|modifiedText|String|form|수정한 댓글 내용|
-### Responses
 
 ## 댓글 삭제
 - `DELETE/comments/{commentId}`
@@ -291,15 +281,6 @@
   }
 }
 ```
-
-## 답글 수정
-- `POST /replies/{replyId}`
-### Request Parameters
-|Name|Type|Param Type|Description|
-|:--|:--|:--|:--|
-|replyId|Long|path|답글 고유 번호|
-|modifiedText|String|form|수정한 답글 내용|
-### Responses
 
 ## 답글 삭제
 - `DELETE /replies/{replyId}`
