@@ -20,6 +20,7 @@
 |:--|:--|:--|:--|
 |POST|/posts|[게시물 등록](#게시물-등록)|form|
 |GET|/posts|[게시물 목록 조회](#게시물-목록-조회)|api|
+|GET|/posts/{postId}|[게시물 조회](#게시물-조회)|api|
 |POST|/posts/{postId}|[게시물 수정](#게시물-수정)|form|
 |DELETE|/posts/{postId}|[게시물 삭제](#게시물-삭제)|api|
 
@@ -150,6 +151,41 @@
     "maxSize": 10,
     "page": 0
   }
+}
+```
+
+## 게시물 조회
+- `GET /posts/{postId}`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|postId|Long|path|게시물 고유 번호|
+### Responses
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|postId|Long|body|게시물 고유 번호|
+|member.memberId|Long|body|회원 고유 번호|
+|member.nickname|String|body|회원 별명|
+|member.imagePath|String|body|프로필 사진 경로|
+|filePaths|`List<String>`|body|게시물 동영상 경로 또는 여러 이미지 경로. 현 버전은 이미지만 해당|
+|text|String|body|게시물 글|
+|createdDate|LocalDateTime|body|게시물 생성 날짜|
+|commentCount|Long|body|게시물에 달린 댓글 개수|
+
+```json
+{
+  "postId": 0,
+  "member": {
+    "memberId": 0,
+    "nickname": "junjun",
+    "imagePath": "/images/a1.png"
+  },
+  "filePaths": [
+    "/images/a1.png"
+  ],
+  "text": "제가 올린 게시물입니다.",
+  "createdDate": "2022-04-01 22:22:22",
+  "commentCount": 0
 }
 ```
 
