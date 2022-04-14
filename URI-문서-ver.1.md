@@ -71,6 +71,7 @@
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |member.memberId|Long|body|회원 고유 번호|
+|member.name|String|body|회원 이름|
 |member.nickname|String|body|회원 별명|
 |member.imagePath|String|body|프로필 사진 경로|
 |count|Long|body|회원 인원 수. 최대 50명|
@@ -79,6 +80,7 @@
   "members": [
     {
       "memberId": 0,
+      "name": "준영",
       "nickname": "junjun",
       "imagePath": "/image/a01.png"
     }
