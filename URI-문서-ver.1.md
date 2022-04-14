@@ -51,16 +51,15 @@
 |DELETE|/replies/{replyId}|[답글 삭제](#답글-삭제)|api|
 ---
 # Description
-
-## 게시물 등록
-- `POST /posts`
+## 이미지 파일 조회
+= GET `/images/{originalFileName}`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|memberId|Long|form|회원 고유 번호|
-|files|`List<MultipartFile>`|form|동영상 또는 여러 이미지. 현 버전은 이미지만 해당|
-|text|String|form|게시물 글|
+|originalFileName|String|path|파일 이름. ex) image.png|
 ### Responses
+#### 200 OK
+- 이미지 파일 반환
 
 ## 회원 목록 검색
 - `GET /members`
@@ -87,16 +86,7 @@
   "count": 50
 }
 ```
-## 이미지 파일 조회
-= GET `/images/{originalFileName}`
-### Request Parameters
-|Name|Type|Param Type|Description|
-|:--|:--|:--|:--|
-|originalFileName|String|path|파일 이름. ex) image.png|
 
-### Responses
-#### 200 OK
-- 이미지 파일 반환
 ## 회원 등록
 - `POST /members/signup`
 ### Request Parameters
