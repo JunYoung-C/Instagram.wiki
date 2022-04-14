@@ -13,6 +13,11 @@
 |:--|:--|:--|:--|
 |GET|/|메인 페이지 조회|-|
 
+## 이미지
+|Method|URI|Description|type|
+|:--|:--|:--|:--|
+|GET|/images/{originalFileName}|이미지 파일 조회|-|
+
 ## 회원
 |Method|URI|Description|type|
 |:--|:--|:--|:--|
@@ -82,7 +87,16 @@
   "count": 50
 }
 ```
+## 이미지 파일 조회
+= GET `/images/{originalFileName}`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|originalFileName|String|path|파일 이름. ex) image.png|
 
+### Responses
+#### 200 OK
+- 이미지 파일 반환
 ## 회원 등록
 - `POST /members/signup`
 ### Request Parameters
