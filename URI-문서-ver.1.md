@@ -52,7 +52,7 @@
 ---
 # Description
 ## 이미지 파일 조회
-= GET `/images/{originalFileName}`
+- `GET /images/{originalFileName}`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
