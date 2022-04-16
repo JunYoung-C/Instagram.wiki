@@ -1,12 +1,6 @@
 > 버전 : [스프린트 2](https://github.com/JunYoung-C/myproject1/milestone/2)
 
 - HTTP form과 HTTP api를 혼용하여 사용하였다.
-- 참고 자료
-  - [REST API 제대로 알고 사용하기](https://meetup.toast.com/posts/92)
-  - [What is REST](https://restfulapi.net/)
-  - [REST API Reference](https://github.com/BoB10-SEDR/Server/wiki/REST-API-Reference)
-  - [Boost-course Full-Stack Web Developer public Api](http://49.236.147.192:9090/swagger-ui.html#/%EC%98%88%EC%95%BD_API)
-  - [인프런 HTTP 강의](https://www.inflearn.com/course/http-%EC%9B%B9-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC)
 # 목차
 ## 메인
 |Method|URI|Description|type|
@@ -67,6 +61,8 @@
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |nickname|String|query|별명에 nickname을 포함하는 회원 검색|
+|page|int|query|페이지 인덱스.|
+|size|int|query|페이지당 인원 수. 최대 50명|
 ### Responses
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
@@ -125,6 +121,7 @@
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |page|int|query|페이지 인덱스. 0부터 시작.|
+|size|int|query|페이지당 게시물 수. 최대 10개|
 ### Responses
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
@@ -234,6 +231,7 @@
 |:--|:--|:--|:--|
 |postId|Long|query|게시물 고유 번호|
 |page|int|query|페이지 인덱스. 0부터 시작.|
+|size|int|query|페이지당 댓글 수. 최대 20개|
 ### Responses
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
@@ -294,6 +292,7 @@
 |:--|:--|:--|:--|
 |commentId|Long|query|댓글 고유 번호|
 |page|int|query|페이지 인덱스. 0부터 시작.|
+|size|int|query|페이지당 답글 수. 최대 20개|
 ### Responses
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
