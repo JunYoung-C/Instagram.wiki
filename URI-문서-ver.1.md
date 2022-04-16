@@ -115,7 +115,6 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|memberId|Long|form|회원 고유 번호|
 |files|`List<MultipartFile>`|form|동영상 또는 여러 이미지. 현 버전은 이미지만 해당|
 |text|String|form|게시물 글|
 ### Responses
@@ -225,7 +224,6 @@
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |postId|Long|form|게시물 고유 번호|
-|memberId|Long|form|회원 고유 번호|
 |text|String|form|댓글 내용|
 ### Responses
 
@@ -286,7 +284,6 @@
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |commentId|Long|form|댓글 고유 번호|
-|memberId|Long|form|회원 고유 번호|
 |text|String|form|답글 내용|
 ### Responses
 
