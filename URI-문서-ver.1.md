@@ -68,6 +68,7 @@
 |:--|:--|:--|:--|
 |nickname|String|query|별명에 nickname을 포함하는 회원 검색|
 ### Responses
+#### 200 OK
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |member.memberId|Long|body|회원 고유 번호|
@@ -109,6 +110,7 @@
 |signInId|String|form|전화번호, 사용자 이름 또는 이메일 중 하나|
 |password|String|form|비밀번호|
 ### Responses
+#### 200 OK
 
 ## 게시물 등록
 - `POST /posts`
@@ -118,6 +120,7 @@
 |files|`List<MultipartFile>`|form|동영상 또는 여러 이미지. 현 버전은 이미지만 해당|
 |text|String|form|게시물 글|
 ### Responses
+#### 200 OK
 
 ## 게시물 목록 조회
 - `GET /posts`
@@ -126,6 +129,7 @@
 |:--|:--|:--|:--|
 |page|int|query|페이지 인덱스. 0부터 시작.|
 ### Responses
+#### 200 OK
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |post.postId|Long|body|게시물 고유 번호|
@@ -173,6 +177,7 @@
 |:--|:--|:--|:--|
 |postId|Long|path|게시물 고유 번호|
 ### Responses
+#### 200 OK
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |postId|Long|body|게시물 고유 번호|
@@ -209,7 +214,7 @@
 |postId|Long|path|게시물 고유 번호|
 |modifiedText|String|form|수정한 게시물 글. 글만 변경 가능.|
 ### Responses
-
+#### 200 OK
 ## 게시물 삭제
 - `DELETE /posts/{postId}`
 ### Request Parameters
@@ -217,7 +222,7 @@
 |:--|:--|:--|:--|
 |postId|Long|path|게시물 고유 번호|
 ### Responses
-
+#### 200 OK
 ## 댓글 등록
 - `POST /comments`
 ### Request Parameters
@@ -226,7 +231,7 @@
 |postId|Long|form|게시물 고유 번호|
 |text|String|form|댓글 내용|
 ### Responses
-
+#### 200 OK
 ## 댓글 목록 조회
 - `GET /comments`
 ### Request Parameters
@@ -235,6 +240,7 @@
 |postId|Long|query|게시물 고유 번호|
 |page|int|query|페이지 인덱스. 0부터 시작.|
 ### Responses
+#### 200 OK
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |comment.commentId|Long|body|댓글 고유 번호|
@@ -277,7 +283,7 @@
 |:--|:--|:--|:--|
 |commentId|Long|path|댓글 고유 번호|
 ### Responses
-
+#### 200 OK
 ## 답글 등록
 - `POST /replies`
 ### Request Parameters
@@ -286,7 +292,7 @@
 |commentId|Long|form|댓글 고유 번호|
 |text|String|form|답글 내용|
 ### Responses
-
+#### 200 OK
 ## 답글 목록 조회
 - `GET /replies`
 ### Request Parameters
@@ -295,6 +301,7 @@
 |commentId|Long|query|댓글 고유 번호|
 |page|int|query|페이지 인덱스. 0부터 시작.|
 ### Responses
+#### 200 OK
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |reply.replyId|Long|body|답글 고유 번호|
@@ -335,5 +342,5 @@
 |:--|:--|:--|:--|
 |replyId|Long|path|답글 고유 번호|
 ### Responses
-
+#### 200 OK
 
