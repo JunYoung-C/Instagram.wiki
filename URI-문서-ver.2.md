@@ -1,6 +1,6 @@
 > 버전 : [스프린트 2](https://github.com/JunYoung-C/myproject1/milestone/2)
 
-- HTTP form과 HTTP api를 혼용하여 사용하였다.
+- HTML form과 HTTP api를 혼용하여 사용하였다.
 # 목차
 ## 메인
 |Method|URI|Description|type|
